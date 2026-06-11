@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-placeholder">🌱 SustentAgro</div>
+            <span class="tag-agrinho">#agrinho</span>
+        </div>
+        <nav>
+            <button id="btn-theme" aria-label="Alternar modo de cor">Ajustar Tema 🌓</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro-section">
+            <h1>Agro Forte, Futuro Sustentável</h1>
+            <p class="subtitle">O equilíbrio perfeito entre a produtividade no campo e a preservação do nosso meio ambiente.</p>
+        </section>
+
+        <section class="interactive-box">
+            <h2>Simulador de Práticas Sustentáveis</h2>
+            <p>Insira seu nome e selecione as práticas que você apoia para ver o impacto no futuro do planeta:</p>
+            
+            <form id="sustainable-form" onsubmit="event.preventDefault();">
+                <div class="form-group">
+                    <label for="username">Seu Nome:</label>
+                    <input type="text" id="username" placeholder="Digite seu nome aqui..." required>
+                </div>
+
+                <div class="form-group check-group">
+                    <label>
+                        <input type="checkbox" id="chk-reuso" value="25"> Reúso de água na irrigação
+                    </label>
+                    <label>
+                        <input type="checkbox" id="chk-solar" value="25"> Uso de energia solar na fazenda
+                    </label>
+                    <label>
+                        <input type="checkbox" id="chk-plantio" value="25"> Plantio direto (proteção do solo)
+                    </label>
+                    <label>
+                        <input type="checkbox" id="chk-bio" value="25"> Uso de bioinsumos e controle biológico
+                    </label>
+                </div>
+
+                <button type="button" id="btn-calcular">Calcular Equilíbrio</button>
+            </form>
+        </section>
+
+        <section id="result-section" class="result-box hidden">
+            <h3 id="feedback-title">Olá!</h3>
+            <p id="feedback-text"></p>
+            <div class="progress-bar-container">
+                <div id="progress-bar" class="progress-bar">0%</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido de forma autoral para fins educativos e componentes de Programação.</p>
+        <p>Mídias e ícones customizados no Canva.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
